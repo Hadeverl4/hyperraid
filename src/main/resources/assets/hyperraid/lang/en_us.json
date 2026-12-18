@@ -1,0 +1,14 @@
+{
+  "item.hyperraid.guard_air_support_order": "Guard Air Support Order",
+  "item.hyperraid.guard_signal_horn": "Guard Signal Horn",
+  "item.hyperraid.guard_support_horn": "Guard Support Horn",
+  "item.hyperraid.guard_heavy_horn": "Guard Heavy Horn",
+  "item.hyperraid.guard_command_horn": "Guard Command Horn",
+  "item.hyperraid.guard_war_horn": "Guard War Horn",
+  "message.hyperraid.support_requested": "Guard air support requested. ETA: %s seconds.",
+  "message.hyperraid.support_approaching": "Guard air support is approaching.",
+  "message.hyperraid.support_cooldown": "Air support is unavailable for another %s seconds.",
+  "message.hyperraid.support_wrong_dimension": "Guard air support is only available in the Overworld.",
+  "message.hyperraid.support_disabled": "Guard air support is disabled.",
+  "message.hyperraid.support_invalid": "This air support tier is not configured."
+}

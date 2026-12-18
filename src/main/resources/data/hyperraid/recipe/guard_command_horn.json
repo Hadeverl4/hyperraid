@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "hyperraid:guard_air_support_order"
+  },
+  "base": {
+    "item": "hyperraid:guard_heavy_horn"
+  },
+  "addition": {
+    "item": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "hyperraid:guard_command_horn",
+    "count": 1
+  }
+}

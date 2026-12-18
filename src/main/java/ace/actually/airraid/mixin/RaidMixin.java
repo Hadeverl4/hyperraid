@@ -47,11 +47,16 @@ public abstract class RaidMixin {
 
             // Spawn the squadron above the raid spawn position
             float yaw = this.world.random.nextFloat() * 360.0f;
+            double spawnY = RaidSpawner.getTerrainRelativeSpawnY(
+                    this.world,
+                    pos.getX(),
+                    pos.getZ(),
+                    IAAddonConfig.INSTANCE.spawnHeight);
 
             RaidSpawner.spawnSquadronAt(
                     this.world,
                     pos.getX(),
-                    pos.getY() + 50, // Spawn high up
+                    spawnY,
                     pos.getZ(),
                     yaw,
                     raidFaction

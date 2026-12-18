@@ -4,7 +4,11 @@
   "compatibilityLevel": "JAVA_17",
   "mixins": [
     "VehicleEntityMixin",
-    "RaidMixin"
+    "RaidMixin",
+    "BulletWeaponMixin"
+  ],
+  "client": [
+    "EngineVehicleSoundMixin"
   ],
   "injectors": {
     "defaultRequire": 1

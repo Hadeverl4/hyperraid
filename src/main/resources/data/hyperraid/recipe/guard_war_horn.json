@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "hyperraid:guard_air_support_order"
+  },
+  "base": {
+    "item": "hyperraid:guard_command_horn"
+  },
+  "addition": {
+    "item": "minecraft:dragon_breath"
+  },
+  "result": {
+    "id": "hyperraid:guard_war_horn",
+    "count": 1
+  }
+}

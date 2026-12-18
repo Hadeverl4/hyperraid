@@ -1,0 +1,14 @@
+{
+  "item.hyperraid.guard_air_support_order": "Lệnh Không viện Vệ binh",
+  "item.hyperraid.guard_signal_horn": "Kèn Tín hiệu Vệ binh",
+  "item.hyperraid.guard_support_horn": "Kèn Không viện Vệ binh",
+  "item.hyperraid.guard_heavy_horn": "Kèn Trọng viện Vệ binh",
+  "item.hyperraid.guard_command_horn": "Kèn Chỉ huy Vệ binh",
+  "item.hyperraid.guard_war_horn": "Kèn Chiến trận Vệ binh",
+  "message.hyperraid.support_requested": "Đã yêu cầu không viện Vệ binh. ETA: %s giây.",
+  "message.hyperraid.support_approaching": "Phi đội Vệ binh đang tiếp cận.",
+  "message.hyperraid.support_cooldown": "Không viện chưa sẵn sàng trong %s giây nữa.",
+  "message.hyperraid.support_wrong_dimension": "Không viện Vệ binh chỉ hoạt động ở Overworld.",
+  "message.hyperraid.support_disabled": "Hệ thống không viện Vệ binh đang bị tắt.",
+  "message.hyperraid.support_invalid": "Tier không viện này chưa được cấu hình."
+}

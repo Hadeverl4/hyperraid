@@ -27,7 +27,8 @@
     "minecraft": "~1.21.1",
     "java": ">=21",
     "fabric-api": "*",
-    "immersive_aircraft": ">=1.4.1"
+    "immersive_aircraft": ">=1.4.1",
+    "guardvillagers": "*"
   },
   "suggests": {
     "modmenu": "*"

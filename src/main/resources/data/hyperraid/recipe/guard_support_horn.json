@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "hyperraid:guard_air_support_order"
+  },
+  "base": {
+    "item": "hyperraid:guard_signal_horn"
+  },
+  "addition": {
+    "item": "minecraft:emerald"
+  },
+  "result": {
+    "id": "hyperraid:guard_support_horn",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "hyperraid:guard_air_support_order"
+  },
+  "base": {
+    "item": "hyperraid:guard_support_horn"
+  },
+  "addition": {
+    "item": "minecraft:diamond"
+  },
+  "result": {
+    "id": "hyperraid:guard_heavy_horn",
+    "count": 1
+  }
+}
